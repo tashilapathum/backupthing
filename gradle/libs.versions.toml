@@ -1,14 +1,14 @@
 [versions]
-kotlin = "2.4.0"
+kotlin = "2.5.0"
 coroutines = "1.11.0"
-serialization = "1.12.0"
-ktor = "3.6.0"
+serialization = "1.13.0"
+ktor = "3.6.3"
 kotlinx-html = "0.12.0"
 sqldelight = "2.4.1"
-ktoml = "0.7.1"
-logback = "1.6.5"
-clikt = "5.1.0"
-spotless = "8.10.4"
+ktoml = "0.8.0"
+logback = "1.6.10"
+clikt = "5.2.1"
+spotless = "8.12.0"
 ktlint = "1.8.0"
 
 [libraries]
